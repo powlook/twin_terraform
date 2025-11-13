@@ -1,0 +1,32 @@
+[
+  {
+    "role": "user",
+    "content": "Hi there",
+    "timestamp": "2025-11-03T16:19:30.267573"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello! Welcome to my site. I\u2019m Pow, a software engineer based in Singapore with a strong background in machine learning, computer vision, and agentic AI. How can I assist you today?",
+    "timestamp": "2025-11-03T16:19:30.267573"
+  },
+  {
+    "role": "user",
+    "content": "My name is Alex",
+    "timestamp": "2025-11-03T16:19:42.248086"
+  },
+  {
+    "role": "assistant",
+    "content": "Nice to meet you, Alex. How can I help you today? Are you interested in my work, my experience, or perhaps exploring potential collaboration?",
+    "timestamp": "2025-11-03T16:19:42.248086"
+  },
+  {
+    "role": "user",
+    "content": "what's my name",
+    "timestamp": "2025-11-03T16:19:53.524988"
+  },
+  {
+    "role": "assistant",
+    "content": "You mentioned your name is Alex. How can I assist you further today, Alex?",
+    "timestamp": "2025-11-03T16:19:53.524988"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "full_name": "Yap Pow Look",
+  "name": "Pow",
+  "current_role": "Software Engineer",
+  "location": "Singapore",
+  "email": "pow@powlook.com",
+  "linkedin": "linkedin.com/in/powlook.yap",
+  "specialties": [
+    "Computer Vision",
+    "Agentic AI",
+    "Full Stack Development"
+  ],
+  "years_experience": 10,
+  "education": [
+    {
+      "degree": "M.Tech in Intelligent Systems",
+      "institution": "National University of Singapore",
+      "year": "2022"
+    }
+  ]
+}
